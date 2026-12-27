@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+
+const posts = await getCollection('blog');
+
+const pillars = posts
+  .filter((post) => post.data.role === 'pillar')
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const clusters = pillars.map((pillar) => ({
+  pillar,
+  spokes: posts.filter(
+    (post) => post.data.cluster === pillar.data.cluster && post.data.role === 'spoke'
+  )
+}));
+
+const clusterSize = (cluster: string) =>
+  posts.filter((post) => post.data.cluster === cluster).length;
+
+const siteName = 'SEO Site'; // TODO: replace with your site name
+---
+
+<BaseLayout
+  title={`${siteName} — In-depth Guides & Topic Clusters`}
+  description="Clear, practical guides organized into topic clusters. Start with a pillar guide, then drill into focused articles on each subtopic."
+  canonicalPath="/"
+>
+  <section class="hero">
+    <h1>{siteName}</h1>
+    <p>
+      In-depth guides organized into topic clusters. Each cluster starts with a
+      comprehensive pillar guide, backed by focused articles that cover every
+      subtopic in detail.
+    </p>
+  </section>
+
+  <section id="featured-guides">
+    <h2>Featured Guides</h2>
+    <div class="card-grid">
+      {
+        pillars.map((pillar) => (
+          <a class="card" href={pillar.data.slug}>
+            <h3>{pillar.data.title}</h3>
+            <p>{pillar.data.description}</p>
+            <span class="card-meta">
+              {clusterSize(pillar.data.cluster)} article
+              {clusterSize(pillar.data.cluster) === 1 ? '' : 's'} in this cluster
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="topic-clusters">
+    <h2>Topic Clusters</h2>
+    {
+      clusters.map(({ pillar, spokes }) => (
+        <div class="cluster">
+          <h2>
+            <a href={pillar.data.slug}>{pillar.data.title}</a>
+          </h2>
+          <ul>
+            {spokes.map((spoke) => (
+              <li>
+                <a href={spoke.data.slug}>{spoke.data.title}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </section>
+</BaseLayout>
