@@ -1,0 +1,43 @@
+{
+  "role": "spoke",
+  "target_file": "01-spoke.md",
+  "primary_keyword": "composite vs wood decking lifespan and maintenance",
+  "proposed_slug": "composite-vs-wood-decking-lifespan-and-maintenance",
+  "seo_title": "Composite vs Wood Decking: Lifespan & Maintenance Costs",
+  "meta_description": "Composite lasts 25-30+ years with soap-and-water cleaning; wood needs staining every 2-3 years. See 20-year total costs and when wood still wins.",
+  "h2_outline": [
+    "Lifespan compared: composite 25-30+ years vs wood 10-25 years",
+    "Maintenance tasks and cost over time: staining cycles vs soap-and-water cleaning",
+    "20-year total cost of ownership: upfront price vs cumulative upkeep",
+    "What shortens each deck's life: rot, UV, joists, drainage, and thermal expansion gaps",
+    "When wood still wins: budget-first builds, natural look, and DIY refinishing",
+    "TimberCore warranty and build details that protect the 25-year lifespan"
+  ],
+  "verified_facts": [
+    "TimberCore Decking: residential composite decking supply + turnkey installation within a 60 km metro radius, free laser measurement, 3D quote in 48h.",
+    "Installation timeline: 2-3 days for a 25-35 m2 deck, 4-5 days for multi-level or sloped decks.",
+    "Warranty: 25-year structural/stain/fade coverage; zero sanding, oiling, or sealing required.",
+    "Boards: co-extruded WPC (60% reclaimed hardwood fiber, 35% recycled HDPE, 5% UV stabilizers) with 360-degree polymer cap; hollow-chamber 140x23 mm and solid-core 140x25 mm in 4.0 m lengths; R11 slip rating, brushed wood-grain finish.",
+    "Substructure: powder-coated 40x60 mm aluminum joists at 350 mm OC (300 mm for 45-degree diagonal), adjustable polypropylene pedestals 35-220 mm, 316 stainless hidden T-clips, 5 mm drainage gap, 1.5-2% slope away from the house.",
+    "2026 pricing: material only $58-74/m2; turnkey over concrete slab $145-185/m2; full ground-prep elevated build $195-250/m2. Add-ons: old deck demo +$28/m2, stair risers/border trim +$22/lin m, LED lights +$35/fixture.",
+    "Case studies: 32 m2 pine patio replacement $5,440 ($170/m2) in 2.5 days; 48 m2 sloped pool surround $10,320 ($215/m2) in 4 days over an 180 mm drop with 110 pedestals.",
+    "Pitfalls: softwood joists rot in 7-10 years; thermal expansion of 1.5-2 mm per linear meter requires gaps; washing above 1,500 PSI or steel shovels gouge the polymer cap."
+  ],
+  "serp_findings": {
+    "intent": "Commercial-investigation: homeowners comparing composite vs wood decking weigh lifespan, upfront price, and ongoing maintenance (staining/sealing cycles vs soap-and-water washing) to decide which is the better long-term value; many pages also answer 'is it worth it' and 'when does composite break even'.",
+    "competitor_heading_gaps": [
+      "Most competitors compare generic 'composite' vs 'pressure-treated wood' but rarely cover capped/WPC tiers separately, leaving a gap for a specific co-extruded product with a stated warranty.",
+      "Nearly all pages quantify maintenance in staining/sealing cycles but skip installation-side durability factors (joist spacing, drainage slope, thermal expansion gaps) that actually decide real lifespan.",
+      "Break-even/year math is common, but few pages show a worked local-currency or per-m2 example, or a concrete case study with timeline.",
+      "Few competitors address cleaning limits (pressure-washing PSI, abrasives) or what voids the warranty, which matches TimberCore's pitfalls content.",
+      "Almost no SERP page ties maintenance cost to a turnkey installation quote with add-on pricing (demo, trim, lighting)."
+    ],
+    "people_also_ask": [
+      "How long does composite decking last?",
+      "Is composite decking worth the extra cost compared to wood?",
+      "Does composite decking need to be sealed or stained?",
+      "What is the annual maintenance cost of composite vs wood decking?",
+      "Can you pressure wash composite decking?"
+    ]
+  }
+}

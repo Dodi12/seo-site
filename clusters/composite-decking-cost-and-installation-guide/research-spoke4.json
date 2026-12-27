@@ -1,0 +1,41 @@
+{
+  "role": "spoke",
+  "target_file": "04-spoke.md",
+  "primary_keyword": "how to clean and maintain composite decking",
+  "proposed_slug": "/blog/how-to-clean-and-maintain-composite-decking",
+  "seo_title": "How to Clean & Maintain Composite Decking (2026 Guide)",
+  "meta_description": "Step-by-step cleaning and maintenance for composite decking: soap-and-water wash, stain removal, pressure-washing limits under 1,500 PSI, and winter care.",
+  "h2_outline": [
+    "Routine cleaning: the weekly sweep and monthly soap-and-water wash",
+    "Stain and grime removal: grease, tannin, mold and mildew by type",
+    "Pressure washing limits: PSI, nozzle and standoff distance that won't gouge the cap",
+    "Winter care: snow removal, ice melt and the plastic-shovel rule",
+    "What never to do: no sanding, sealing, oiling or metal scrapers",
+    "Keeping the warranty valid: the 25-year stain and fade guarantee explained"
+  ],
+  "verified_facts": [
+    "TimberCore boards are co-extruded WPC (60% reclaimed hardwood fiber, 35% recycled HDPE, 5% UV stabilizers) with a 360° polymer cap, so no sanding, oiling or sealing is needed.",
+    "The 360° polymer cap and brushed wood-grain surface are what pressure washing above 1,500 PSI or metal snow shovels can gouge, voiding stain protection.",
+    "Warranty covers 25 years structural/stain/fade with zero sanding, oiling or sealing required.",
+    "Thermal expansion is 1.5-2 mm per linear meter, so cleaning routines should keep board gaps and drainage clear of debris.",
+    "Substructure uses powder-coated 40×60 mm aluminum joists at 350 mm OC with 316 stainless hidden T-clips and a 5 mm drainage gap.",
+    "Softwood joists rot in 7-10 years, which is why the aluminum joist and pedestal system matters for long-term maintenance cost."
+  ],
+  "serp_findings": {
+    "intent": "Informational/how-to: owners of existing composite decks want a practical cleaning routine (frequency, products, tools), stain-removal methods, pressure-washing safety limits, and seasonal/winter care. Some commercial intent bleeds in (best cleaners, cleaners by stain type).",
+    "competitor_heading_gaps": [
+      "Most pages lead with step-by-step cleaning but bury or skip winter/snow care (Trex UK and Fiberon mention plastic shovels only in passing); a dedicated winter-care H2 is a differentiator.",
+      "Pressure-washing limits are scattered and inconsistent across competitors (Trex says 1,500-3,100 PSI, Fiberon says under 2,500 PSI, EnviroBuild under 1,500 PSI, Millboard under 2,000 PSI); a single clear limits section with a stated PSI and standoff distance fills the gap.",
+      "Stain removal by type (grease, tannin/leaf, mold, sunscreen, tar) is only covered in depth by EnviroBuild and compositedeckingguide.com; most guides have one generic 'stubborn stains' paragraph.",
+      "Few competitors tie maintenance back to the warranty: Trex requires spills cleaned within seven days to keep the stain warranty, but nobody explains the cap-layer mechanics behind it.",
+      "Almost no page explains why sanding/sealing/oiling is unnecessary (polymer cap structure), leaving the 'why composite is different from wood' framing unowned."
+    ],
+    "people_also_ask": [
+      "How often should you clean composite decking?",
+      "Do composite decks need sealing or staining?",
+      "Can you pressure wash composite decking?",
+      "Can you use bleach on composite decking?",
+      "How do you remove mold and mildew from composite decking?"
+    ]
+  }
+}

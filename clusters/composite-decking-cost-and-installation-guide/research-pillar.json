@@ -1,0 +1,47 @@
+{
+  "role": "pillar",
+  "target_file": "00-pillar.md",
+  "primary_keyword": "composite decking cost and installation guide",
+  "proposed_slug": "composite-decking-cost-and-installation-guide",
+  "seo_title": "Composite Decking Cost & Installation Guide (2026)",
+  "meta_description": "What composite decking costs in 2026 — $58–74/m² material, $145–250/m² turnkey — plus a step-by-step installation guide, timelines and real case studies.",
+  "h2_outline": [
+    "What composite decking costs in 2026: material, substructure and labour breakdown",
+    "Turnkey pricing by deck type: slab, elevated and multi-level builds",
+    "The installation process step by step: layout, joists, boards and finishing",
+    "How long installation takes: 25–35 m² in 2–3 days, multi-level in 4–5",
+    "Substructure choices that affect price and lifespan: aluminum joists vs softwood",
+    "Hidden fasteners vs face screws: cost, look and maintenance impact",
+    "Ongoing costs after installation: cleaning, maintenance and the 25-year warranty",
+    "Real project examples: what a 32 m² replacement and a 48 m² pool surround actually cost"
+  ],
+  "verified_facts": [
+    "Brand: TimberCore Decking — residential composite decking supply + turnkey installation, 60 km metro radius, free laser measurement, 3D quote in 48h.",
+    "Timeline: 2-3 days for 25-35 m² deck, 4-5 days for multi-level/sloped builds.",
+    "Warranty: 25-year structural/stain/fade; zero sanding, oiling or sealing.",
+    "Boards: co-extruded WPC (60% reclaimed hardwood fiber, 35% recycled HDPE, 5% UV stabilizers) with 360° polymer cap; hollow-chamber 140×23 mm, solid-core 140×25 mm, 4.0 m lengths; R11 slip rating, brushed wood-grain.",
+    "Substructure: powder-coated 40×60 mm aluminum joists @350 mm OC (300 mm for 45° diagonal), adjustable polypropylene pedestals 35-220 mm, 316 stainless hidden T-clips, 5 mm drainage gap, 1.5-2% slope away from house.",
+    "Pricing 2026: material only $58-74/m²; turnkey over concrete slab $145-185/m²; full ground-prep elevated build $195-250/m².",
+    "Add-ons: old deck demo +$28/m², stair risers/border trim +$22/lin m, LED lights +$35/fixture.",
+    "Case studies: 32 m² pine patio replacement $5,440 ($170/m²) in 2.5 days; 48 m² sloped pool surround $10,320 ($215/m²) in 4 days over 180 mm drop with 110 pedestals.",
+    "Pitfalls: softwood joists rot in 7-10 yrs; thermal expansion 1.5-2 mm per linear meter needs gaps; >1,500 PSI washing or steel shovels gouge the cap."
+  ],
+  "serp_findings": {
+    "intent": "Primarily commercial-investigation. Top results are 2026 cost guides (costguidehq, Bob Vila, HomeGuide, remodelingexpense, deckcostguide) answering 'what does a composite deck cost per square foot / for a given size', split between material-only, boards+substructure and fully-installed ranges ($5-$18 material, $10-$20 labour, $16-$80 installed per sq ft depending on scope). Secondary intent is DIY installation: step-by-step guides from manufacturers (TimberTech, NewTechWood, Deckorators) and retailers (Lowe's, This Old House, Decks.com) covering joist spacing, gapping, face vs hidden fasteners. Users want: price ranges by deck size, what's included in a quote, labour share (~60%), and how long installation takes. Gap: almost nobody prices in m², separates slab-over vs elevated builds, or gives real installation day-counts for small decks.",
+    "competitor_heading_gaps": [
+      "No top result gives a day-by-day installation timeline for small decks (25-35 m²) — all timelines are vague ('a few days').",
+      "Nobody breaks cost into material / substructure / labour / add-ons (demo, stairs, lighting) the way an installer's quote does; ranges are muddled across scopes.",
+      "Missing angle: softwood joist rot (7-10 yrs) as the hidden cost that eats the 'composite is cheaper long term' argument — competitors compare board lifespan only.",
+      "Thermal expansion gapping (1.5-2 mm per linear meter) is mentioned by manufacturer PDFs but never tied to cost/consequence in ranking pages.",
+      "Cleaning limits (>1,500 PSI gouges the cap) are absent from cost guides — only manufacturer care sheets mention it.",
+      "No competitor shows real project case studies with final invoice numbers; all pricing is generic ranges."
+    ],
+    "people_also_ask": [
+      "How much does composite decking cost per square foot installed?",
+      "How much does it cost to build a 20x20 composite deck?",
+      "How long does composite decking last compared to wood?",
+      "Is composite decking cheaper than wood in the long run?",
+      "Does composite decking need staining or sealing?"
+    ]
+  }
+}

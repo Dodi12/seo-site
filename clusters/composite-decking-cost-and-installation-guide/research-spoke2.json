@@ -1,0 +1,44 @@
+{
+  "role": "spoke",
+  "target_file": "02-spoke.md",
+  "primary_keyword": "aluminum vs wood joists for composite decking",
+  "proposed_slug": "aluminum-vs-wood-joists-composite-decking",
+  "seo_title": "Aluminum vs Wood Joists for Composite Decking: Cost Rules",
+  "meta_description": "Aluminum vs wood joists for composite decking: rot resistance, span rules (350 mm / 300 mm diagonal), pedestal systems and true 2026 cost per m².",
+  "h2_outline": [
+    "Durability and rot: why softwood joists fail in 7-10 years",
+    "Cost comparison: aluminum joists vs treated wood per m²",
+    "Adjustable pedestal systems (35-220 mm) for sloped and elevated decks",
+    "Joist spacing rules: 350 mm OC, 300 mm for 45° diagonal layouts",
+    "Thermal expansion, drainage gaps and hidden T-clip fastening",
+    "When wood joists still make sense — and how to choose"
+  ],
+  "verified_facts": [
+    "TimberCore Decking supplies residential composite decking plus turnkey installation within a 60 km metro radius, with free laser measurement and a 3D quote in 48 hours.",
+    "Timeline: 2-3 days for a 25-35 m² deck; 4-5 days for multi-level or sloped builds.",
+    "Warranty: 25-year structural/stain/fade coverage; zero sanding, oiling or sealing.",
+    "Boards: co-extruded WPC (60% reclaimed hardwood fiber, 35% recycled HDPE, 5% UV stabilizers) with 360° polymer cap; hollow-chamber 140×23 mm and solid-core 140×25 mm boards in 4.0 m lengths; R11 slip rating, brushed wood-grain.",
+    "Substructure: powder-coated 40×60 mm aluminum joists at 350 mm on-center (300 mm for 45° diagonal), adjustable polypropylene pedestals 35-220 mm, 316 stainless hidden T-clips, 5 mm drainage gap, 1.5-2% slope away from house.",
+    "Pricing 2026: material only $58-74/m²; turnkey over concrete slab $145-185/m²; full ground-prep elevated build $195-250/m². Add-ons: old deck demo +$28/m², stair risers/border trim +$22/lin m, LED lights +$35/fixture.",
+    "Case studies: 32 m² pine patio replacement for $5,440 ($170/m²) in 2.5 days; 48 m² sloped pool surround for $10,320 ($215/m²) in 4 days over an 180 mm drop using 110 pedestals.",
+    "Pitfalls: softwood joists rot in 7-10 years; thermal expansion of 1.5-2 mm per linear meter requires gaps; washing above 1,500 PSI or steel shovels gouge the polymer cap."
+  ],
+  "serp_findings": {
+    "intent": "Commercial-investigation: homeowners and DIY builders choosing between aluminum and wood (or plastic/composite) joists as the substructure for composite decking. They want a direct material comparison — lifespan, rot, cost per m², span/spacing rules — plus installation guidance (pedestals, clips, ventilation) before committing to a substructure purchase.",
+    "competitor_heading_gaps": [
+      "Competitors cover generic material pros/cons tables but rarely give concrete 2026 per-m² cost figures for the joist-vs-frame decision.",
+      "Nobody ties spacing rules to the board format actually sold (e.g. 350 mm OC with 300 mm for 45° diagonal on 140 mm boards); most cite US code 16\"/12\" OC generically.",
+      "Pedestal systems appear only on system-vendor pages (Solver, Exterpark); comparison articles mention them in passing without height ranges (35-220 mm) or sloped-build use cases.",
+      "Thermal expansion and drainage gaps are mentioned but almost never quantified (1.5-2 mm per linear meter, 5 mm gap) or linked to clip systems.",
+      "Fastener material (316 stainless hidden T-clips vs standard screws) is a recurring gap — competitors discuss screw holding for wood but not clip-based aluminum systems.",
+      "Real installed-cost case studies with timeline and price per m² are absent from the comparison SERP."
+    ],
+    "people_also_ask": [
+      "What joists should you use for composite decking?",
+      "How far apart should joists be for composite decking?",
+      "Are aluminum joists better than wood joists for decking?",
+      "Can composite decking be installed over pedestal systems?",
+      "How long do treated wood deck joists last before they rot?"
+    ]
+  }
+}

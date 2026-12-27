@@ -1,0 +1,46 @@
+{
+  "role": "spoke",
+  "target_file": "03-spoke.md",
+  "primary_keyword": "hidden fasteners vs face screws composite decking",
+  "proposed_slug": "/blog/hidden-fasteners-vs-face-screws-composite-decking",
+  "seo_title": "Hidden Fasteners vs Face Screws for Composite Decking",
+  "meta_description": "Hidden clips give a screw-free surface and even gaps; face screws cost less and repair faster. We compare both for composite decking, honestly.",
+  "h2_outline": [
+    "Why the fastener choice changes how your composite deck looks",
+    "Installation speed and cost: clips vs face screws",
+    "Corrosion resistance: 316 stainless clips vs coated face screws",
+    "Drainage and airflow gaps the fastener system must hold",
+    "Which method wins for your TimberCore deck"
+  ],
+  "verified_facts": [
+    "TimberCore Decking supplies residential composite decking and turnkey installation within a 60 km metro radius, with free laser measurement and a 3D quote in 48h.",
+    "Timeline: 2-3 days for a 25-35 m2 deck; 4-5 days for multi-level or sloped builds.",
+    "Warranty: 25-year structural, stain and fade coverage; zero sanding, oiling or sealing.",
+    "Boards are co-extruded WPC: 60% reclaimed hardwood fiber, 35% recycled HDPE, 5% UV stabilizers, with a 360-degree polymer cap.",
+    "Board profiles: hollow-chamber 140x23 mm and solid-core 140x25 mm, in 4.0 m lengths, R11 slip rating, brushed wood-grain finish.",
+    "Substructure: powder-coated 40x60 mm aluminum joists at 350 mm OC (300 mm for 45-degree diagonal) and adjustable polypropylene pedestals from 35-220 mm.",
+    "Fastening: 316 marine-grade stainless hidden T-clips maintain a uniform 5 mm drainage and airflow gap between boards, with 1.5-2% slope away from the house.",
+    "Pricing 2026: material only $58-74/m2; turnkey over concrete slab $145-185/m2; full ground-prep elevated build $195-250/m2.",
+    "Add-ons: old deck demo +$28/m2; stair risers and border trim +$22/lin m; LED lights +$35/fixture.",
+    "Case studies: 32 m2 pine patio replacement for $5,440 ($170/m2) in 2.5 days; 48 m2 sloped pool surround for $10,320 ($215/m2) in 4 days over an 180 mm drop with 110 pedestals.",
+    "Pitfalls: softwood joists rot in 7-10 years; thermal expansion is 1.5-2 mm per linear meter so gaps are required; washing above 1,500 PSI or steel shovels gouge the cap."
+  ],
+  "serp_findings": {
+    "intent": "Commercial-investigation: homeowners comparing hidden clip systems vs color-matched face screws before ordering composite decking; they want a look/speed/cost/repair tradeoff, compatibility with grooved vs square-edge boards, and a recommendation for stairs and borders. Top results are comparison guides with direct-answer blocks and pros/cons tables.",
+    "competitor_heading_gaps": [
+      "Nobody ties fastener choice to drainage/airflow gap consistency (5 mm uniform gap) as a first-class H2; gaps are mentioned only inside clip mechanics.",
+      "Corrosion is covered generically (rust spots, cheap screws) but rarely with marine-grade stainless (316) specifics for coastal or poolside decks.",
+      "Thermal expansion (1.5-2 mm per linear meter) and lock rows are covered by only one competitor (tanzite); most skip movement accommodation entirely.",
+      "No competitor gives concrete per-square-meter/per-square-foot cost deltas tied to a real installed-price range; cost sections stay vague ('$0.50-$1.00/sq ft').",
+      "Barefoot safety and R11 slip performance are mentioned once (newtechwpc) but never linked to board surface finish.",
+      "Almost all competitors are US-market; local-radius, timeline and measurement-service angles are absent."
+    ],
+    "people_also_ask": [
+      "Are hidden fasteners required for composite decking?",
+      "How far apart should hidden deck fasteners be installed?",
+      "Can I use hidden fasteners on square edge composite boards?",
+      "Can you mix hidden fasteners and face screws on the same deck?",
+      "Which method looks better on a small deck?"
+    ]
+  }
+}
